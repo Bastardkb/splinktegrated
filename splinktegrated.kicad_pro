@@ -778,7 +778,7 @@
         "uuid": "7353e96a-343a-4876-b497-b1d205a14d97"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR52,#PWR58,#PWR64,#PWR94-98,USB5001-5004",
     "variants": []
   },
   "sheets": [
