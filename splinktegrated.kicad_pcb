@@ -16645,7 +16645,7 @@
 		(uuid "713a928f-423f-4923-996e-4a54a3bcf823")
 		(at 217.4 80.32 180)
 		(property "Reference" "USB5004"
-			(at 0 -6.375 0)
+			(at -66.66 -21.39 0)
 			(layer "F.SilkS")
 			(uuid "809b11c7-18d8-4ff2-af69-73b44780384f")
 			(effects
@@ -18209,7 +18209,7 @@
 		(uuid "7507efcb-e139-47dc-9614-2266e2b83020")
 		(at 202.4 80.32 180)
 		(property "Reference" "USB5003"
-			(at 0 -6.375 0)
+			(at -66.66 -21.39 0)
 			(layer "F.SilkS")
 			(uuid "4f86990e-13de-48ee-b47e-92bd4021ed29")
 			(effects
@@ -21844,7 +21844,7 @@
 		(uuid "8a0c376c-d22d-497f-a862-9a9bf7ce0613")
 		(at 165.4 80.3 180)
 		(property "Reference" "USB5002"
-			(at 0 -6.375 0)
+			(at 71.56 -8.5 0)
 			(layer "F.SilkS")
 			(uuid "205cc9d6-3d44-4a42-9a06-92bff72dbb8e")
 			(effects
@@ -30031,7 +30031,7 @@
 		(uuid "b7485780-40d0-4d5d-9c26-c7ead8bcf7f0")
 		(at 150.4 80.2825 180)
 		(property "Reference" "USB5001"
-			(at 0 -6.375 0)
+			(at 71.56 -8.5 0)
 			(layer "F.SilkS")
 			(uuid "5d550441-9cd6-4980-b9ab-d70f391c93d1")
 			(effects
