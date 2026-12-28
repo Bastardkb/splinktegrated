@@ -19743,7 +19743,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C364279"
+		(property "LCSC" "C19077498"
 			(at -195.58 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19833,7 +19833,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C364279"
+		(property "LCSC" "C19077498"
 			(at -113.03 276.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19921,7 +19921,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -209.55 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20009,7 +20009,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -127 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27543,7 +27543,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -106.68 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27631,7 +27631,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -10.16 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29435,7 +29435,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 24.765 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -29468,7 +29468,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C130719"
+		(property "LCSC" "C2286"
 			(at 24.765 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -29528,7 +29528,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 43.815 414.02 0)
 			(hide yes)
 			(show_name no)
@@ -29561,7 +29561,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C130719"
+		(property "LCSC" "C2286"
 			(at 43.815 414.02 0)
 			(hide yes)
 			(show_name no)
@@ -35889,7 +35889,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -139.7 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -35982,7 +35982,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -46.99 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -38659,7 +38659,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C123899"
+		(property "LCSC" "C7420329"
 			(at -76.2 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -38749,7 +38749,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C123899"
+		(property "LCSC" "C7420329"
 			(at 20.32 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -39520,7 +39520,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -242.57 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -39613,7 +39613,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98288"
+		(property "LCSC" "C14709"
 			(at -167.64 283.21 0)
 			(hide yes)
 			(show_name no)
